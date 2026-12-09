@@ -1,0 +1,23 @@
+name = "PrecedentLeanCapstone"
+version = "1.0.0"
+defaultTargets = ["Solution", "Challenge"]
+testDriver = "tests"
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+warningAsError = true
+
+[[lean_lib]]
+name = "Capstone"
+globs = ["Capstone.+"]
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_exe]]
+name = "tests"
+root = "Tests"

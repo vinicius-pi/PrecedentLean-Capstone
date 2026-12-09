@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Capstone.uniform_deletion_discontinuity",
+    "Capstone.shared_restoration_upper_bound",
+    "Capstone.shared_restoration_sharp_frontier",
+    "Capstone.shared_pro_facts_collapse",
+    "Capstone.undeletable_key_obstructs_greedy",
+    "Capstone.probe_information_commitment_inversion"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound"
+  ]
+}

@@ -1,0 +1,60 @@
+version: v0.4
+project:
+  name: PrecedentLean-Capstone
+  description: >
+    Six results about common rulings under multiple readings of precedent.
+    Jointly deleting adverse records can reduce the required ratio width.
+    The restoration bounds are sharp. Selecting a ratio factor solely by the
+    number of aligned keys it covers can leave an undeletable key uncovered.
+    In a two-reading game, every legal width-one reply to the identifying probe
+    rules out a strategy guaranteeing plaintiff capture for any subsequent
+    width cap, finite horizon and probe pool. A blind probe enables a
+    two-round guarantee.
+  authors: ["Vinícius M. Pimenta"]
+  responsible_maintainers: ["Vinícius M. Pimenta"]
+  license: Apache-2.0
+classification:
+  arxiv: [cs.LO, cs.GT]
+  msc2020: ["03B35", "91A26"]
+sources:
+  - title: "Uniform Decisions under Ambiguous Precedent: Sharp Restoration Bounds and Information–Commitment Inversion"
+    type: original-proof
+    relationship: other
+    note: "First standalone presentation and formal proof of these six results (extracted from the author's PrecedentLean v2.0 research suite)."
+  - title: Rules and Reasons in the Theory of Precedent
+    authors: [John F. Horty]
+    id: "doi:10.1017/S1352325211000036"
+    type: paper
+    location: "Legal Theory 17(1), 2011, pp. 1–33"
+    relationship: background
+    note: The opposing reasons and pairwise consistency test supply the legal model.
+  - title: "The Logic of Precedent: Constraint, Freedom, and Common Law Reasoning"
+    authors: [John F. Horty]
+    location: Cambridge University Press, 2025
+    type: book
+    relationship: background
+    note: Uses the binary reason model. The book is not the source of the six game and repair theorems.
+status:
+  scope: Six finite binary-factor results. See the theorem-by-theorem correspondence in the README.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Quot.sound]
+automation:
+  methods:
+    - method: agent
+      models: [gpt-6.2-astra]
+      framework: Codex
+      tool_setup: Human-directed frontier-model proof development with Lean elaboration and kernel checks.
+      prompting_notes: The maintainer specified the legal semantics, target statements and verification conditions.
+  spend_usd: "subscription-based"
+  notes: Automated proof drafting, compiler feedback, dependency inspection and reproducibility checks.
+fidelity:
+  divergences: >
+    Flat factors have binary polarity. Keys are distinct, aligned record IDs, and a
+    shared deletion removes the same IDs under all readings. Public filings retain
+    their two lists of factors. No court identity, calendar, jurisdictional authority
+    or corpus frequency is inferred. Formal validity does not establish legal authority.
+review:
+  status: self-assessed
+  reviewers: []
+  notes: Machine-checked proofs. Independent human mathematical and legal review remain open.
