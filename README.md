@@ -19,7 +19,15 @@ The challenge contains the legal definitions and the six independent statements.
 
 ## Provenance and scope
 
-The legal vocabulary adapts John F. Horty's *Rules and Reasons in the Theory of Precedent* (2011) and *The Logic of Precedent* (2025). The six results form a standalone development extracted from the author's PrecedentLean v2.0 research suite. This repository contains its proof development and requires Lean core alone. The frequency counterexample gives the favorable reading of key zero a different adverse fact so that the union of the two histories is consistent as well. Horizon counts include the first probe. The model uses flat binary factors, with no inference from formal legality to the authority of an actual court.
+The legal vocabulary adapts John F. Horty's *Rules and Reasons in the Theory of Precedent* (2011) and *The Logic of Precedent* (2025). None of the six results or proofs were previously published in a journal or conference proceedings, or circulated as a public preprint.
+
+All six results were first developed by the author in the private PrecedentLean v2.0 research suite and also appear in full-library form in the public companion repository [SeldenLean](https://github.com/vinicius-pi/SeldenLean/tree/84e07e519c64ce8b9703728dfd8d45ceca834c51):
+
+- `uniform_deletion_discontinuity`, `shared_restoration_upper_bound`, `shared_restoration_sharp_frontier`, and `shared_pro_facts_collapse` are standalone reconstructions of the corresponding theorems in `PrecedentLean v2.0` and `SeldenLean` (`UniformDeletion`, `SharedRestoration`, `RestorationSharp`, and `StructuralDichotomies`).
+- `undeletable_key_obstructs_greedy` adapts the greedy-obstruction counterexample from `PrecedentLean v2.0` / `SeldenLean`, modifying key 0's defendant-side fact in the favorable reading so that the union of the two histories is consistent as well.
+- `probe_information_commitment_inversion` packages the probe-inversion theorems from `PrecedentLean v2.0` / `SeldenLean` (`StructuralDichotomies.Probe`) into a single standalone statement.
+
+This repository contains its own self-contained proof development and requires Lean core alone. Horizon counts include the first probe. The model uses flat binary factors, with no inference from formal legality to the authority of an actual court.
 
 ## Reproduce
 

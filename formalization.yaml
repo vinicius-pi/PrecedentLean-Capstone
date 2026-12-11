@@ -20,7 +20,13 @@ sources:
   - title: "Uniform Decisions under Ambiguous Precedent: Sharp Restoration Bounds and Information–Commitment Inversion"
     type: original-proof
     relationship: other
-    note: "First standalone presentation and formal proof of these six results (extracted from the author's PrecedentLean v2.0 research suite)."
+    note: >
+      Original results and proofs by the author. None of the six results or proofs
+      were previously published in a journal or conference proceedings, or circulated
+      as a public preprint. All six were first developed in the author's private PrecedentLean
+      v2.0 research suite and also appear in full-library form in the companion
+      public repository SeldenLean; this repository is their first standalone,
+      Lean-core-only formalization.
   - title: Rules and Reasons in the Theory of Precedent
     authors: [John F. Horty]
     id: "doi:10.1017/S1352325211000036"
@@ -34,6 +40,16 @@ sources:
     type: book
     relationship: background
     note: Uses the binary reason model. The book is not the source of the six game and repair theorems.
+related_formalizations:
+  - id: https://github.com/vinicius-pi/SeldenLean/tree/84e07e519c64ce8b9703728dfd8d45ceca834c51
+    relationship: adapts
+    note: >
+      Full-library public research repository (commit 84e07e519c64ce8b9703728dfd8d45ceca834c51)
+      containing the broader 157-target formalization derived from the author's
+      private PrecedentLean v2.0 suite. Theorems 1–4 correspond to UniformDeletion,
+      SharedRestoration, RestorationSharp, and StructuralDichotomies; Theorem 5
+      adapts the greedy-obstruction fixture so the union of histories is consistent;
+      Theorem 6 packages the probe-inversion theorems into one standalone statement.
 status:
   scope: Six finite binary-factor results. See the theorem-by-theorem correspondence in the README.
   sorry_count: 0
